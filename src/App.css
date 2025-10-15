@@ -1,0 +1,105 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  background: linear-gradient(90deg, #ffd400 0%, #ff86c8 45%, #7f00ff 100%);
+}
+
+.user h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.user ul li {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+ 
+}
+
+.gap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user {
+  background-color: rgba(245, 245, 220, 0.377);
+  border-radius: 10px;
+  padding:40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 0 8px #fff, inset 0 0 8px #fff, 0 0 16px #c6e2ff,
+        inset 0 0 16px #c6e2ff, 0 0 32px #c6e2ff, inset 0 0 32px #c6e2ff;
+       
+}
+
+.user2 {
+   background-color: rgba(245, 245, 220, 0.377);
+  border-radius: 10px;
+  padding:40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 50px;
+    box-shadow: 0 0 8px #fff, inset 0 0 8px #fff, 0 0 16px #c6e2ff,
+    inset 0 0 16px #c6e2ff, 0 0 32px #c6e2ff, inset 0 0 32px #c6e2ff;
+}
+
+.user2 h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.user2 ul li {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.user3 {
+   background-color: rgba(245, 245, 220, 0.377);
+  border-radius: 10px;
+  padding:40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 50px;
+    box-shadow: 0 0 8px #fff, inset 0 0 8px #fff, 0 0 16px #c6e2ff,
+    inset 0 0 16px #c6e2ff, 0 0 32px #c6e2ff, inset 0 0 32px #c6e2ff;
+}
+
+.user3 h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.user3 ul li {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.gap1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.com {
+  width: 60%;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  background-color: #8000ff2d;
+  border-radius: 10px;
+ 
+}
